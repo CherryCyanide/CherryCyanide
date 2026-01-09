@@ -1,5 +1,7 @@
 ## Hi there 👋
+My name is Gil, and I am currently a student majoring in Computer Science. 
 
+I enjoy game development in my spare time. 
 <!--
 **CherryCyanide/CherryCyanide** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
